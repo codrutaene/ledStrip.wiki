@@ -20,3 +20,5 @@ void loop() {
 
     delay(100);
 }
+
+https://richardallen.me/2015/03/02/arduino-uno-push-buttons.html
