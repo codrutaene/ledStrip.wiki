@@ -26,3 +26,8 @@ https://richardallen.me/2015/03/02/arduino-uno-push-buttons.html
 
 power up neopixels
 https://www.eerkmans.nl/powering-lots-of-leds-from-arduino/
+
+
+https://www.hackster.io/Tittiamo/clock-set-date-time-0d46a4
+https://www.hackster.io/Tittiamo/italian-word-clock-0d2670
+https://www.instructables.com/id/Javelins-Word-Clock/
