@@ -22,3 +22,7 @@ void loop() {
 }
 
 https://richardallen.me/2015/03/02/arduino-uno-push-buttons.html
+
+
+power up neopixels
+https://www.eerkmans.nl/powering-lots-of-leds-from-arduino/
