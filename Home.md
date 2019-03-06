@@ -1,4 +1,6 @@
 https://www.tweaking4all.com/hardware/arduino/adruino-led-strip-effects/
+https://www.tweaking4all.com/hardware/arduino/arduino-ws2812-led/
+
 https://www.hackster.io/Tittiamo/italian-word-clock-0d2670
 https://create.arduino.cc/editor/Tittiamo/5e477421-6bc2-4240-982d-1a2d8b848527/preview
 https://www.instructables.com/id/Javelins-Word-Clock/
