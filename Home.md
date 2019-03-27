@@ -1,4 +1,6 @@
 button software debouncer
+xymatrix,collorPalette ledstrip example
+
 
 https://www.hackster.io/Tittiamo/italian-word-clock-0d2670
 https://create.arduino.cc/editor/Tittiamo/5e477421-6bc2-4240-982d-1a2d8b848527/preview
