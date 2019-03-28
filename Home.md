@@ -1,6 +1,8 @@
 button software debouncer
 xymatrix,collorPalette ledstrip example
 
+https://hackaday.com/2016/08/24/realize-the-truth-there-is-no-word-clock/
+
 
 https://www.hackster.io/Tittiamo/italian-word-clock-0d2670
 https://create.arduino.cc/editor/Tittiamo/5e477421-6bc2-4240-982d-1a2d8b848527/preview
